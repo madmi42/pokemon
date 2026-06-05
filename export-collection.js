@@ -10,6 +10,8 @@
 
 process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
 
+require('dotenv').config();
+
 const { chromium } = require('playwright-extra');
 const StealthPlugin = require('puppeteer-extra-plugin-stealth');
 const ExcelJS = require('exceljs');
@@ -19,8 +21,13 @@ const fs = require('fs');
 chromium.use(StealthPlugin());
 
 // ─── CONFIG ────────────────────────────────────────────────────────────────
-const USERNAME = 'Maqs';
-const PASSWORD = 'MadsErPokemon69';
+const USERNAME = process.env.POKECARDEX_USERNAME;
+const PASSWORD = process.env.POKECARDEX_PASSWORD;
+
+if (!USERNAME || !PASSWORD) {
+  console.error('Error: POKECARDEX_USERNAME and POKECARDEX_PASSWORD must be set in .env');
+  process.exit(1);
+}
 const BASE_URL = 'https://www.pokecardex.com';
 const AES_KEY = 'oe61R0RgVTJm9omokoKuRem2N2GUbUZ8';
 const OUTPUT_FILE = path.join(__dirname, 'pokemon-collection.xlsx');
