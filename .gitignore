@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Angular
+frontend/.angular/
+frontend/dist/
+
+# Output files
+*.xlsx
+*.xls
+
+# Debug / test artifacts generated during development
+debug-*.png
+debug-*.html
+debug-*.json
+test-*.png
+test-*.html
+test-*.json
+test-cookies.json
+test-decrypted.json
+test-api-responses.json
+react-bundle.js
+fetch-bundle.js
+
+# .NET build output
+backend/**/bin/
+backend/**/obj/
+backend/**/*.user
+
+# Environment / secrets
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db

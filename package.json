@@ -1,0 +1,20 @@
+{
+  "name": "pokemon-trade-portal",
+  "version": "1.0.0",
+  "description": "A full-stack Pokémon card trading platform built with Angular 17 and .NET 8.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "playwright": "^1.60.0",
+    "playwright-extra": "^4.3.6",
+    "playwright-extra-plugin-stealth": "^0.0.1",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
